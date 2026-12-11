@@ -42,7 +42,7 @@ export PYTHONPATH=$PWD/src/common:$PWD/src/students:$PWD/src/networks:$PWD/src/a
    - reproducibility: `r3_prepare.py`, `r3_compare.py`.
 5. **Tables and notebooks:**
    - `src/common/export_results.py` writes `results/seb/` (`MD5SUMS.txt`);
-   - the 10 notebooks `notebooks/seb/01_data_splits` … `10_tables_figures` call `src/common/pipeline.py`. They are stored without outputs; run them with `projectmill` or `slurm/run_stage_notebooks.sbatch`. In check mode they read `results/seb/` and verify the md5.
+   - the 10 notebooks `notebooks/seb/01_data_splits` … `10_tables_figures` call `src/common/pipeline.py`. They are stored without outputs; run them with `jupyter nbconvert --to notebook --execute --inplace` or `slurm/run_stage_notebooks.sbatch`. In check mode they read `results/seb/` and verify the md5.
 
 ## Saved weights (`weights/`)
 Each `.pt` holds the `state_dict` and the input / target normalisation.
