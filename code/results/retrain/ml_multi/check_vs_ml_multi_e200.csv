@@ -1,0 +1,9 @@
+column,n,max_abs_diff,rows_old,rows_new
+epochs_run,840,0.0,840,840
+best_epoch,840,0.0,840,840
+val_loss_train_glaciers,840,0.0,840,840
+dSMB_ml,840,0.0,840,840
+dSMB_teacher,840,0.0,840,840
+ratio,840,0.0,840,840
+r_val_daily_heldout,840,0.0,840,840
+RMSE_val_daily_heldout,840,0.0,840,840

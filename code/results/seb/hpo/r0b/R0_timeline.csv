@@ -1,0 +1,21 @@
+step,time,evidence
+"0 default ML configuration fixed (ml_student.py defaults, used since the morning runs; ml_student_v3 keeps them)",before 2026-12-10 16:56:51,ml_student_v3.py l. 110-112; ml_student_stop15 runs of the morning
+1 test opened,2026-12-10 16:56:51,REPORTE_SEB.md
+2a P3 structured students: test metrics computed (job dasc_st),2026-12-10 17:00:06,sacct 1585513 end (COMPLETED)
+2b P3 ML1/ML2 default configuration: test metrics computed (P0b job),2026-12-10 17:05:03,sacct 1585508 end (COMPLETED)
+2b P3 ML1/ML2 default configuration: test metrics computed (P0b job),2026-12-10 17:05:30,sacct 1585509 end (COMPLETED)
+2b P3 ML1/ML2 default configuration: test metrics computed (P0b job),2026-12-10 17:04:41,sacct 1585510 end (COMPLETED)
+2b P3 ML1/ML2 default configuration: test metrics computed (P0b job),2026-12-10 17:05:05,sacct 1585511 end (COMPLETED)
+"2c P3 summary first computed (dasc_summary.py committed, run right after)",2026-12-10 17:06:38,git 66e0513
+3a P6 defined: search space (24 configurations / network),2026-12-10 17:02:35,git 2194752
+3b P6 defined: selection score,2026-12-10 17:04:03,git e88e265
+"3c P6 search started (GPU, 1 seed, val only)",2026-12-10 17:06:58,sacct 1585516 start
+3d P6 search ended,2026-12-10 17:35:09,sacct 1585516 end
+3e one-seed P6 winner written (superseded by R0b; its runs 1585518-20 cancelled; ML2 rows / winner_summary.csv were written but NOT read),2026-12-10 17:35:18,file mtime; jobs_m2.txt
+4a R0b rule fixed (5 seeds),2026-12-10 17:36:18,git 0830638
+4b R0b rule fixed (10 seeds; supersedes 4a),2026-12-10 17:36:34,git 217adf4
+4c R0b re-evaluation runs ended (val only),2026-12-10 17:41:40,sacct 1585521 end (COMPLETED)
+4c R0b re-evaluation runs ended (val only),2026-12-10 17:42:03,sacct 1585522 end (COMPLETED)
+5 final configuration chosen (R0b_decision.yaml),2026-12-10 17:42:05,file mtime; ML1: default; ML2: default
+"6 ML1 test of the final configuration = default (P0b; computed at step 2b, BEFORE P6; default fixed before test)",see 2b,ml_student_stop15n
+"6 ML2 test of the final configuration = default (P0b; computed at step 2b, BEFORE P6; default fixed before test)",see 2b,ml_student_stop15n

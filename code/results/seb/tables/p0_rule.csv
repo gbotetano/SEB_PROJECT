@@ -1,0 +1,7 @@
+teacher,fit,n_glaciers,glaciers_pass,passes,verdict_original_rule,glaciers_pass_inside,passes_inside,verdict_added_after_seeing
+COSIPY,DD (bounded),7,2,ANT QQG,FAIL,0,,FAIL
+COSIPY,"DD (no bounds, sensitivity)",7,0,,sensitivity only (not used to decide),1,ZON,—
+COSIPY,PDD (bounded),7,1,QQG,FAIL,0,,FAIL
+TropSEB,DD (bounded),7,3,AG QQG ZON,FAIL,0,,FAIL
+TropSEB,"DD (no bounds, sensitivity)",7,0,,sensitivity only (not used to decide),0,,—
+TropSEB,PDD (bounded),7,3,AG SG ZON,FAIL,0,,FAIL

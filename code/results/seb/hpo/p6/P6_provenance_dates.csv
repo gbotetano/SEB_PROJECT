@@ -1,0 +1,11 @@
+item,time,commit,subject
+test opened (REPORTE_SEB.md),2026-12-10 16:56:51,,
+configs/dasc_hpo.yaml: search space (24 configs / network) and selection rule,2026-12-10 17:02:35 -0600,2194752,seb: DASC P6 random-search configurations fixed before running
+configs/dasc_hpo.yaml: search space (24 configs / network) and selection rule,2026-12-10 17:04:03 -0600,e88e265,seb: P6 selection score fixed; GPU timing probe
+slurm/gpu_hpo.sbatch: GPU driver,2026-12-10 17:06:57 -0600,33f90aa,seb: DASC P6 GPU random search driver
+src/dasc_hpo_select.py: selection code,2026-12-10 17:08:37 -0600,793dabf,seb: DASC P6 selection and winner summary
+GPU search job 1585516 submitted (sacct; state COMPLETED),2026-12-10 17:06:57,,
+GPU search job 1585516 started (sacct; state COMPLETED),2026-12-10 17:06:58,,
+GPU search job 1585516 ended (sacct; state COMPLETED),2026-12-10 17:35:09,,
+dasc_hpo/hpo_trials.csv written,2026-12-10 17:35:18,,
+dasc_hpo/winner.yaml written,2026-12-10 17:35:18,,

@@ -1,0 +1,241 @@
+code,seed,reference,file,max_abs_diff
+AG,20261210,forcingnet,monthly,0.0
+AG,20261210,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261210,forcingnet_hist,monthly,0.0
+AG,20261210,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261211,forcingnet,monthly,0.0
+AG,20261211,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261211,forcingnet_hist,monthly,0.0
+AG,20261211,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261212,forcingnet,monthly,0.0
+AG,20261212,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261212,forcingnet_hist,monthly,0.0
+AG,20261212,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261213,forcingnet,monthly,0.0
+AG,20261213,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261213,forcingnet_hist,monthly,0.0
+AG,20261213,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261214,forcingnet,monthly,0.0
+AG,20261214,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261214,forcingnet_hist,monthly,0.0
+AG,20261214,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261215,forcingnet,monthly,0.0
+AG,20261215,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261215,forcingnet_hist_s15,monthly,0.0
+AG,20261215,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261216,forcingnet,monthly,0.0
+AG,20261216,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261216,forcingnet_hist_s15,monthly,0.0
+AG,20261216,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261217,forcingnet,monthly,0.0
+AG,20261217,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261217,forcingnet_hist_s15,monthly,0.0
+AG,20261217,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261218,forcingnet,monthly,0.0
+AG,20261218,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261218,forcingnet_hist_s15,monthly,0.0
+AG,20261218,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261219,forcingnet,monthly,0.0
+AG,20261219,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+AG,20261219,forcingnet_hist_s15,monthly,0.0
+AG,20261219,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261210,forcingnet,monthly,0.0
+ANT,20261210,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261210,forcingnet_hist,monthly,0.0
+ANT,20261210,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261211,forcingnet,monthly,0.0
+ANT,20261211,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261211,forcingnet_hist,monthly,0.0
+ANT,20261211,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261212,forcingnet,monthly,0.0
+ANT,20261212,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261212,forcingnet_hist,monthly,0.0
+ANT,20261212,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261213,forcingnet,monthly,0.0
+ANT,20261213,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261213,forcingnet_hist,monthly,0.0
+ANT,20261213,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261214,forcingnet,monthly,0.0
+ANT,20261214,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261214,forcingnet_hist,monthly,0.0
+ANT,20261214,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261215,forcingnet,monthly,0.0
+ANT,20261215,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261215,forcingnet_hist_s15,monthly,0.0
+ANT,20261215,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261216,forcingnet,monthly,0.0
+ANT,20261216,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261216,forcingnet_hist_s15,monthly,0.0
+ANT,20261216,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261217,forcingnet,monthly,0.0
+ANT,20261217,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261217,forcingnet_hist_s15,monthly,0.0
+ANT,20261217,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261218,forcingnet,monthly,0.0
+ANT,20261218,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261218,forcingnet_hist_s15,monthly,0.0
+ANT,20261218,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261219,forcingnet,monthly,0.0
+ANT,20261219,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ANT,20261219,forcingnet_hist_s15,monthly,0.0
+ANT,20261219,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261210,forcingnet,monthly,0.0
+QIC,20261210,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261210,forcingnet_hist,monthly,0.0
+QIC,20261210,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261211,forcingnet,monthly,0.0
+QIC,20261211,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261211,forcingnet_hist,monthly,0.0
+QIC,20261211,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261212,forcingnet,monthly,0.0
+QIC,20261212,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261212,forcingnet_hist,monthly,0.0
+QIC,20261212,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261213,forcingnet,monthly,0.0
+QIC,20261213,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261213,forcingnet_hist,monthly,0.0
+QIC,20261213,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261214,forcingnet,monthly,0.0
+QIC,20261214,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261214,forcingnet_hist,monthly,0.0
+QIC,20261214,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261215,forcingnet,monthly,0.0
+QIC,20261215,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261215,forcingnet_hist_s15,monthly,0.0
+QIC,20261215,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261216,forcingnet,monthly,0.0
+QIC,20261216,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261216,forcingnet_hist_s15,monthly,0.0
+QIC,20261216,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261217,forcingnet,monthly,0.0
+QIC,20261217,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261217,forcingnet_hist_s15,monthly,0.0
+QIC,20261217,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261218,forcingnet,monthly,0.0
+QIC,20261218,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261218,forcingnet_hist_s15,monthly,0.0
+QIC,20261218,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261219,forcingnet,monthly,0.0
+QIC,20261219,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QIC,20261219,forcingnet_hist_s15,monthly,0.0
+QIC,20261219,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261210,forcingnet,monthly,0.0
+QQG,20261210,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261210,forcingnet_hist,monthly,0.0
+QQG,20261210,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261211,forcingnet,monthly,0.0
+QQG,20261211,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261211,forcingnet_hist,monthly,0.0
+QQG,20261211,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261212,forcingnet,monthly,0.0
+QQG,20261212,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261212,forcingnet_hist,monthly,0.0
+QQG,20261212,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261213,forcingnet,monthly,0.0
+QQG,20261213,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261213,forcingnet_hist,monthly,0.0
+QQG,20261213,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261214,forcingnet,monthly,0.0
+QQG,20261214,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261214,forcingnet_hist,monthly,0.0
+QQG,20261214,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261215,forcingnet,monthly,0.0
+QQG,20261215,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261215,forcingnet_hist_s15,monthly,0.0
+QQG,20261215,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261216,forcingnet,monthly,0.0
+QQG,20261216,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261216,forcingnet_hist_s15,monthly,0.0
+QQG,20261216,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261217,forcingnet,monthly,0.0
+QQG,20261217,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261217,forcingnet_hist_s15,monthly,0.0
+QQG,20261217,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261218,forcingnet,monthly,0.0
+QQG,20261218,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261218,forcingnet_hist_s15,monthly,0.0
+QQG,20261218,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261219,forcingnet,monthly,0.0
+QQG,20261219,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+QQG,20261219,forcingnet_hist_s15,monthly,0.0
+QQG,20261219,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261210,forcingnet,monthly,0.0
+SG,20261210,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261210,forcingnet_hist,monthly,0.0
+SG,20261210,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261211,forcingnet,monthly,0.0
+SG,20261211,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261211,forcingnet_hist,monthly,0.0
+SG,20261211,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261212,forcingnet,monthly,0.0
+SG,20261212,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261212,forcingnet_hist,monthly,0.0
+SG,20261212,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261213,forcingnet,monthly,0.0
+SG,20261213,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261213,forcingnet_hist,monthly,0.0
+SG,20261213,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261214,forcingnet,monthly,0.0
+SG,20261214,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261214,forcingnet_hist,monthly,0.0
+SG,20261214,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261215,forcingnet,monthly,0.0
+SG,20261215,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261215,forcingnet_hist_s15,monthly,0.0
+SG,20261215,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261216,forcingnet,monthly,0.0
+SG,20261216,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261216,forcingnet_hist_s15,monthly,0.0
+SG,20261216,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261217,forcingnet,monthly,0.0
+SG,20261217,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261217,forcingnet_hist_s15,monthly,0.0
+SG,20261217,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261218,forcingnet,monthly,0.0
+SG,20261218,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261218,forcingnet_hist_s15,monthly,0.0
+SG,20261218,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261219,forcingnet,monthly,0.0
+SG,20261219,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+SG,20261219,forcingnet_hist_s15,monthly,0.0
+SG,20261219,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261210,forcingnet,monthly,0.0
+ZON,20261210,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261210,forcingnet_hist,monthly,0.0
+ZON,20261210,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261211,forcingnet,monthly,0.0
+ZON,20261211,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261211,forcingnet_hist,monthly,0.0
+ZON,20261211,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261212,forcingnet,monthly,0.0
+ZON,20261212,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261212,forcingnet_hist,monthly,0.0
+ZON,20261212,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261213,forcingnet,monthly,0.0
+ZON,20261213,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261213,forcingnet_hist,monthly,0.0
+ZON,20261213,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261214,forcingnet,monthly,0.0
+ZON,20261214,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261214,forcingnet_hist,monthly,0.0
+ZON,20261214,forcingnet_hist,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261215,forcingnet,monthly,0.0
+ZON,20261215,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261215,forcingnet_hist_s15,monthly,0.0
+ZON,20261215,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261216,forcingnet,monthly,0.0
+ZON,20261216,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261216,forcingnet_hist_s15,monthly,0.0
+ZON,20261216,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261217,forcingnet,monthly,0.0
+ZON,20261217,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261217,forcingnet_hist_s15,monthly,0.0
+ZON,20261217,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261218,forcingnet,monthly,0.0
+ZON,20261218,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261218,forcingnet_hist_s15,monthly,0.0
+ZON,20261218,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261219,forcingnet,monthly,0.0
+ZON,20261219,forcingnet,"summary (val loss, best epoch, val RMSE)",0.0
+ZON,20261219,forcingnet_hist_s15,monthly,0.0
+ZON,20261219,forcingnet_hist_s15,"summary (val loss, best epoch, val RMSE)",0.0

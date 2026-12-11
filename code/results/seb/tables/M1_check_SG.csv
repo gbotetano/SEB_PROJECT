@@ -1,0 +1,5 @@
+code,model,variant,glacierwide_control,glacierwide_T2,dSMB_T2_from_hru,dSMB_reference,reference_file,max_abs_diff_vs_simulate_full_daily
+SG,COSIPY teacher,selected member,0.021888369748862678,-4.9704084195131895,-4.992296789262052,-4.992296789262051,harmonized/teacher_dSMB_harmonized.csv,
+SG,DD,grid search,0.0033416146293045613,-3.7224523113892123,-3.725793926018517,-3.7258032307967395,"p0/ti_teacher_dSMB.csv (dSMB_DD; window of that file, may differ from the harmonized one)",
+SG,Oerlemans main (best of 10),start seed 20261216,0.05332267951199525,-5.2115019702107945,-5.26482464972279,-5.2648246451033485,"multistart/multistart_members_best.csv (dS; window of that file, may differ from the harmonized one)",1.535984355330311e-09
+SG,LUPI L2 (best of 10),start seed 20261213,0.04071589111333958,-2.378794011098202,-2.4195099022115416,-2.419509895649949,"multistart/multistart_members_best.csv (dS; window of that file, may differ from the harmonized one)",6.410626014405341e-09

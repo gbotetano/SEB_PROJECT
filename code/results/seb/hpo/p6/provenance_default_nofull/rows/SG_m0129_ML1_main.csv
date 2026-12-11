@@ -1,0 +1,2 @@
+code,member,model,variant,seed,epochs_run,best_epoch,val_loss_std,dSMB_ml,dSMB_teacher,ratio,relerr,n_val_years,RMSE_val_annual,bias_val_annual,r_val_annual,RMSE_val_daily,r_val_daily,frac_days_T2_above_train_max,n_train_days,n_val_days,stop_set,n_stop_days,sec,max_epochs,hit_cap,hidden,layers,dropout,lr,weight_decay,seq
+SG,129,ML1,main,20261210,68,60,1.0941857745624772,0.2195393825269218,-4.73762,-0.04633959298696852,1.0463395929869685,0,,,,0.004093568422756205,0.8673472471046949,0.30618401206636503,367,199,train15n,68,15.423773527145386,300,False,32,1,0.0,0.001,0.0,365

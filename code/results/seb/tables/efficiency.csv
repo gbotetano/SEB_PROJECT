@@ -1,0 +1,13 @@
+model,n_params,MACs_per_input_day,note_MACs,train_s_per_run_median,train_core_h_total_84x10,device,inference_s_per_glacier_year,peak_memory_GB_this_measure,n_free_params,cost_per_glacier_year
+"ML1 (LSTM, glacier-wide T and P)",4641,1588512.0,per predicted day (365-step window),15.473722219467163,4.2577854192256925,"CPU, 1 core",0.024187007357657758,1.038704,,
+"ML2 (dense, Bolibar features)",1377,1312.0,,0.166795015335083,0.04943224317497677,"CPU, 1 core",3.5048956781621345e-05,1.038704,,
+ML1 multi-glacier (LOGO),6561,2289312.0,,15.11295998096466,,"GPU (H100), 70 runs in 20 min",,1.038704,,
+"ForcingNet (hourly, per glacier)",5892,135168.0,24 hourly steps,5.350544333457947,,GPU (H100),,1.038704,,
+DD,2,,~6 flops per HRU-day,,,CPU grid search (401 x 361),,1.038704,,
+PDD,3,,~15 flops per HRU-day,,,CPU grid search (13 x 16 x 21),,1.038704,,
+Oerlemans annual (main),9,,~40 flops per HRU-day,,,"CPU, LHS 2000 sets x 10 starts",0.008085431754105062,1.038704,4 (5 where alpha_ice is free),
+Oerlemans albedo_free / LUPI L2 / L2_annual,9,,,,,"CPU, LHS 4000 sets x 10 starts",0.008085431754105062,1.038704,9,
+LUPI L1,9,,,,,"CPU, LHS 2000 sets x 10 starts",0.008085431754105062,1.038704,4-5,
+"COSIPY teacher (HRU, 1 worker)",9 calibrated (of the constants),,,,,"CPU, 1 core",,,,"2.00 core-min (ZON, 56 HRU, hourly; log: 44.1 min for 22 yr)"
+"COSIPY teacher (AWS point, 1 worker)",,,,,,"CPU, 1 core",,,,2.7 core-s per point-year (log: 0.99 min for 22 yr)
+"TropSEB (HRU, 500 m column)",11 LHS (10 free in gate ii),,,,,GPU H100 / CPU,,,,GPU: 0.18-0.20 s per hourly step for 1.5-2.9e5 columns -> ~0.3 GPU-s per ZON glacier-year (56 HRU); CPU: 0.029 s per step for 280 columns on 1 core -> ~52 core-s per ZON glacier-year

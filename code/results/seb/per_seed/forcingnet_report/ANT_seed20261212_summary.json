@@ -1,0 +1,1 @@
+{"code": "ANT", "seed": 20261212, "best_epoch": 79, "epochs_run": 85, "val_loss": 3.178668975830078, "val_RMSE": {"G": 201.180419921875, "LWin": null, "RH2": 14.860838890075684, "U2": 2.716700553894043}, "seconds": 4.724043130874634, "device": "cuda", "n_train_windows": 30}

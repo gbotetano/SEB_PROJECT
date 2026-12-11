@@ -1,0 +1,2 @@
+tag,time,host,slurm_job,device,cpu_model,gpu_model,torch,cuda,threads,deterministic,cudnn_deterministic,cudnn_benchmark,cublas_workspace
+YAN_m0035_ML2_main_3319851,2026-12-10 17:59:28,crest-c020,1585526,cpu,AMD EPYC 9334 32-Core Processor,,2.15.0+cu132,13.2,1,True,True,False,:4096:8

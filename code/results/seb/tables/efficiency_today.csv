@@ -1,0 +1,2 @@
+date,CPU_core_h_allocated,GPU_h,n_jobs,note
+2026-12-10,1525.8291666666664,4.734722222222221,115,allocated core-hours (whole-node jobs count 64 cores even when partly idle); from sacct

@@ -1,0 +1,1 @@
+{"code": "QIC", "seed": 20261213, "best_epoch": 116, "epochs_run": 122, "val_loss": 2.092087984085083, "val_RMSE": {"G": 131.9512176513672, "LWin": null, "RH2": 16.447921752929688, "U2": 2.029057025909424}, "seconds": 13.060190439224243, "device": "cuda", "n_train_windows": 60}

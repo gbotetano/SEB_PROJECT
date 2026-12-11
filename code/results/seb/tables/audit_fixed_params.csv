@@ -1,0 +1,13 @@
+parameter,value,source_file,data_entered,split_used,used_by,independence_note
+alpha_ice_obs,"ZON 0.263; AG 0.27; SG 0.214; QQG 0.341; ANT 0.352",inputs_albedo_20261202/alpha_ice_obs_v8.csv,"median AWS noon albedo < 0.45, dry months, no P in the 2 previous days (n = 774, 525, 82, 80, 150 days)",train+val,"TropSEB (base, gate i, gate ii, P fisica) in ZON AG SG ANT; structured students (a_ice fixed ZON AG SG QQG ANT); bare-ice rule of the albedo-by-phase analysis","val albedo evaluations NOT independent"
+T50_Tw,"1.65, scale 1.17",inputs_albedo_20261202/phase_T50_fit_v8.csv (row ALL/Tw),"500 labelled snow/rain events with measured P >= 75 % (AG 368, ANT 57, ZON 54, SG 21, QQG 0; 135 rain); reproduced exactly here",train (424) + val (76: AG 46, ZON 12, SG 11, ANT 7),"gate (ii), P fisica","AG solid fraction evaluated on the same labelled days -> circular; val phase not independent. Train-only refit: 1.54 / 1.16"
+T50_T2,"2.42, scale 0.91",inputs_albedo_20261202/phase_T50_fit_v8.csv (row ALL/T2),same 500 events,train + val,"Oerlemans / LUPI students (T2 phase)","train-only refit: 2.39 / 0.94"
+a_firn / t_star,"0.694 / 8.72 d",baseline_v2_577/config_577.json,"member 577 chosen with the total J of VAL (REPORTE_M2 l. 894)",val (selection),"frozen baseline; students (fixed)","val not independent for the snow structure"
+a_fresh,0.79,given by Gianella (577 has 0.784),not documented,unknown,students,declared
+d_star (student w_scf),6.4 mm,given by Gianella (observed ZON fit),not documented,unknown,students,declared
+w_scf (P fisica),6 mm,Sicart et al. 2011,literature,external,P fisica,independent
+rrr_mult (P fisica),"ZON 1.23; ANT 1.36",spice/spice_factor_v2.csv,"train hours with measured P, T and wind",train,P fisica,independent of val
+c1_phys (+LE),"10.8-15.3 (15.3-25.3)",c1_phys/c1_phys.csv; c1_phys_with_LE.csv,train forcing,train,"c1phys students; E1",independent of val
+TropSEB mains (sel500),MB rule,tropseb/out/sel500/selection.csv,annual MB of train years,train,"gate i/ii, P fisica, base",independent of val objective (but uses alpha_ice and 577)
+COSIPY 84 accepted members,phase B / v21,benchmark_v8/results/cosipy_hru_T2_members_v21.csv,GLUE target on train,train,teachers,independent
+COSIPY 'best member by val',"ZON 793, AG 113, SG 129, YAN 35, QQG 123, QIC 561, ANT 795/959",ec_annual_members_cosipy_v21.csv (role),val,val,"albedo by phase, fixed area, ML convergence curve, DASC selected members","not independent of val"

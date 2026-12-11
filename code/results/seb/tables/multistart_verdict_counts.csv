@@ -1,0 +1,12 @@
+family,teacher,n_a_PASS,n_b_PASS,n_c_PASS,n_rule_sp_0p5_PASS,n_seeds
+L2_phaseT,COSIPY,0,0,5,0,10
+L2_phaseT_c1phys,COSIPY,0,0,7,1,10
+LUPI L1,COSIPY,0,0,1,0,10
+LUPI L2,COSIPY,0,0,4,0,10
+LUPI L2_annual,COSIPY,0,0,8,0,10
+Oerlemans annual (main),COSIPY,1,0,2,0,10
+Oerlemans annual (main),TropSEB,0,0,1,0,10
+Oerlemans annual albedo_free,COSIPY,0,0,8,0,10
+Oerlemans annual albedo_free,TropSEB,0,0,2,0,10
+annual_main_phaseT,COSIPY,2,0,5,0,10
+annual_main_phaseT_c1phys,COSIPY,0,0,1,0,10

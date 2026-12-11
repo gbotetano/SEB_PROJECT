@@ -1,0 +1,7 @@
+check,value,ok
+trial result files,336.0,True
+trial files with any test column,0.0,True
+trial files with stop_set != train15n,0.0,True
+"reference: max |RMSE_val_daily(P0b, input to end of test) - RMSE_val_daily(input cut at last val day)|",8.41076774199534e-13,True
+reference: same best_epoch in both,14.0,True
+score recomputed from RMSE_val_daily only with the no-test reference: max |diff| vs hpo_trials.csv,4.806510744970183e-11,True

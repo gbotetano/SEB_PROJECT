@@ -1,0 +1,29 @@
+version,model,code,n_runs,frac_hit_cap,best_epoch_median,ratio_median,n_train_days,n_stop_days
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,AG,180,0.0,20.0,0.6264916157777265,1755.0,419.0
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,ANT,120,0.0,43.0,0.3115038525147933,771.0,106.0
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,QIC,110,0.0,27.0,0.3161212546158948,1539.0,259.0
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,QQG,10,0.0,26.0,0.29014177721367734,1162.0,45.0
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,SG,280,0.0,109.0,0.10943678120536296,159.0,290.0
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,YAN,70,0.0,31.5,0.3615272187434797,2180.0,624.0
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,ZON,70,0.0,14.0,0.1887499584214415,4505.0,928.0
+"stop15 (calendar-year stop set), max 60 epochs",ML1,AG,180,0.0,20.0,0.6264916157777265,1755.0,419.0
+"stop15 (calendar-year stop set), max 60 epochs",ML1,ANT,120,0.16666666666666666,43.0,0.3115038525147933,771.0,106.0
+"stop15 (calendar-year stop set), max 60 epochs",ML1,QIC,110,0.03636363636363636,27.0,0.3161212546158948,1539.0,259.0
+"stop15 (calendar-year stop set), max 60 epochs",ML1,QQG,10,0.0,26.0,0.29014177721367734,1162.0,45.0
+"stop15 (calendar-year stop set), max 60 epochs",ML1,SG,280,0.9785714285714285,60.0,0.09528510312514041,159.0,290.0
+"stop15 (calendar-year stop set), max 60 epochs",ML1,YAN,70,0.08571428571428572,31.5,0.3615272187434797,2180.0,624.0
+"stop15 (calendar-year stop set), max 60 epochs",ML1,ZON,70,0.014285714285714285,14.0,0.1887499584214415,4505.0,928.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,AG,180,0.0,17.0,0.6118522398819319,1833.0,327.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,ANT,120,0.0,48.5,0.29949305987768,731.0,132.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,QIC,110,0.0,28.0,0.3233467790246455,1514.0,270.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,QQG,10,0.0,32.0,0.25297630050622766,1011.0,182.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,SG,280,0.0,77.0,0.028108522639300408,367.0,68.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,YAN,70,0.0,25.0,0.3454506180451,2369.0,421.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,ZON,70,0.0,16.0,0.22651815341454368,4604.0,815.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,AG,180,0.0,22.0,0.597770146485385,1833.0,327.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,ANT,120,0.0,69.5,0.329110516573762,731.0,132.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,QIC,110,0.0,37.0,0.35415307398855167,1514.0,270.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,QQG,10,0.0,32.5,0.2644345623187612,1011.0,182.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,SG,280,0.0,104.0,0.1609701378857088,367.0,68.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,YAN,70,0.0,50.0,0.445773652957824,2369.0,421.0
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,ZON,70,0.0,29.0,0.22888668428166586,4604.0,815.0

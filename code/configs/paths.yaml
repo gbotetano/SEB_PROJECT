@@ -1,0 +1,3 @@
+# Roots of the workspace. Set the environment variables gia_root and cosipy_v8 (or edit these lines).
+gia_root: ${gia_root}          # inputs and outputs (model_v8_dev/m2/seb = outputs)
+cosipy_v8: ${cosipy_v8}        # COSIPY v8 package: forcing v8, splits, windows

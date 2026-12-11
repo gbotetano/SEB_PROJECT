@@ -1,0 +1,28 @@
+experiment: lupi
+description: 'LUPI: Oerlemans student with daily privileged information from the COSIPY
+  teacher (daily MB, albedo, snow cover); design and criteria in REPORTE_SEB.md'
+out_dir: ${gia_root}/model_v8_dev/m2/seb/multistart/s20261214/lupi
+student_config: ${repo}/configs/multistart/student_oerlemans_s20261214.yaml
+codes:
+- ZON
+- AG
+- SG
+- YAN
+- QQG
+- QIC
+- ANT
+student_cover_swe: 0.003
+teacher_cover_snowheight_m: 0.01
+seeds:
+  lhs: 20261214
+  bootstrap: 20261210
+fits:
+  L1:
+    space: main
+    loss: daily
+  L2:
+    space: albedo_free
+    loss: daily
+  L2_annual:
+    space: albedo_free
+    loss: annual

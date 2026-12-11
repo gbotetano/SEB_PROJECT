@@ -1,0 +1,36 @@
+# Every seed behind the numbers of the SEB_PROJECT report (10-dic-2026). Read with src/p2config.seeds(); experiment configs that carry their
+# own seed (student_oerlemans*.yaml, lupi*.yaml, multistart/*, e6/*, seb_common / gate_ii / pfisica, dasc_hpo*.yaml) are checked against this
+# file by tests/test_seb_seeds.py. Changing a value here changes the results: do not.
+tropseb_lhs:                     # TropSEB (M2 v2) design, v2_base/v2_recal.py / tropseb/hru_run.design()
+  band: 20261206                 # 420 band members
+  wide: 20261207                 # 180 wide members
+structured_starts:               # LHS start of the structured students (Oerlemans main / albedo_free, LUPI L1 / L2 / L2_annual, phaseT, c1phys);
+  - 20261210                     # start 1 = configs/student_oerlemans.yaml and configs/lupi.yaml; starts 2-10 = configs/multistart/*_s<seed>.yaml
+  - 20261211
+  - 20261212
+  - 20261213
+  - 20261214
+  - 20261215
+  - 20261216
+  - 20261217
+  - 20261218
+  - 20261219
+obs_baseline_starts: [20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219]   # P4 / M6 (dasc_baseline_obs.py)
+train_subset: 20261210           # E6 random train-year subsets (student_oerlemans.py, key train_subset_seed)
+null_shift: [20261210, 20261211, 20261212]   # prueba 0b null shifts (prep_0b.py)
+bootstrap: 20261210              # every bootstrap / resampling RNG (rigor_stats, students_scorecard, lupi_vs_annual, lupi_criteria, lupi_phase_summary,
+                                 # p0_daily_ci, others_corr, spearman_members, e1_apparent, snowdiag)
+ml_reported: [20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219]   # ML1 / ML2 P0 and P0b
+                                 # (ML_SEEDS of their task lists), R0b re-evaluation
+ml_student_default: [20261210, 20261211, 20261212]   # ml_student*.py when ML_SEEDS is not given (first ML run of 10-dic)
+ml_curve:                        # ML convergence curve (configs/ml_student.yaml): seeds start .. start + n - 1
+  start: 20261210
+  n: 100
+ml_multi: [20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219]   # ML1 multi-glacier LOGO
+forcingnet: [20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219]
+curves_shown: [20261210, 20261211, 20261212, 20261213, 20261214]   # P1 curves table (ML1 / ML2 selected members)
+p6:
+  sample: 20261210               # draw of the 24 configurations per network (configs/dasc_hpo.yaml)
+  trial: 20261210                # one seed per trial
+  reference: 20261210            # score reference = default configuration with this seed
+r0b: [20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219]   # configs/dasc_hpo_r0b2.yaml

@@ -1,0 +1,8 @@
+ML1:
+  final: default
+  reason: 'tie: best candidate t04 mean 0.9505 vs default 0.9864; margin 0.0359 <=
+    max sd 0.0408'
+ML2:
+  final: default
+  reason: 'tie: best candidate t13 mean 1.0087 vs default 1.0100; margin 0.0013 <=
+    max sd 0.0189'

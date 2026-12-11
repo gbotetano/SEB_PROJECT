@@ -1,0 +1,23 @@
+net,config,role,metric,glacier_equal,members_pooled,sd_over_seeds,source,n_members,seeds
+ML1,default,FINAL,"R0b val score (7 members, 10 seeds)",0.9863988500959264,0.9863988500959264,0.04083392112981129,dasc_hpo_r0b/R0b_reeval.csv,,
+ML1,t04,candidate (val only),"R0b val score (7 members, 10 seeds)",0.9505342005035523,0.9505342005035523,0.02743829304997467,dasc_hpo_r0b/R0b_reeval.csv,,
+ML1,t12,candidate (val only),"R0b val score (7 members, 10 seeds)",1.0200962288958588,1.0200962288958588,0.06103694356152801,dasc_hpo_r0b/R0b_reeval.csv,,
+ML1,t09,candidate (val only),"R0b val score (7 members, 10 seeds)",1.0858631722392336,1.0858631722392336,0.05758202845040682,dasc_hpo_r0b/R0b_reeval.csv,,
+ML1,default,FINAL,ratio_h (median),0.29824938191277556,0.25827870688775073,0.03738643404952574,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML1,default,FINAL,RMSE_val_daily,0.0036026251802877105,0.0039592713075827955,0.0003536409953643438,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML1,default,FINAL,r_val_daily,0.8642426399558306,0.8759694483576923,0.024560545091752945,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML1,default,FINAL,RMSE_test_daily,0.0035832581409859896,0.0036946743360802823,0.00019753579836578636,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML1,default,FINAL,r_test_daily,0.8523970174084907,0.8658729388531666,0.03274983899185158,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML1,default,FINAL,RMSE_test_annual_rate,0.6056402479718669,0.7003859522310935,0.09028203462623913,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML1,default,FINAL,bias_test_annual_rate,-0.2690386336634857,-0.38141852292320905,0.10027346261276923,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML2,default,FINAL,"R0b val score (7 members, 10 seeds)",1.0100028804262737,1.0100028804262737,0.018906026991294518,dasc_hpo_r0b/R0b_reeval.csv,,
+ML2,t06,candidate (val only),"R0b val score (7 members, 10 seeds)",1.0232965894172106,1.0232965894172106,0.05137872941683065,dasc_hpo_r0b/R0b_reeval.csv,,
+ML2,t13,candidate (val only),"R0b val score (7 members, 10 seeds)",1.0086942995193324,1.0086942995193324,0.016764756064329818,dasc_hpo_r0b/R0b_reeval.csv,,
+ML2,t08,candidate (val only),"R0b val score (7 members, 10 seeds)",1.0193513912963812,1.0193513912963812,0.023576185241797516,dasc_hpo_r0b/R0b_reeval.csv,,
+ML2,default,FINAL,ratio_h (median),0.34015696778452265,0.32509843604350364,0.1251980561545031,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML2,default,FINAL,RMSE_val_daily,0.0035105707538701813,0.003613226281069243,0.0002446912799785203,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML2,default,FINAL,r_val_daily,0.8723034144333929,0.8919973888596466,0.007322853998560315,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML2,default,FINAL,RMSE_test_daily,0.0034500532231702056,0.0035582020269271752,0.0002126359372923142,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML2,default,FINAL,r_test_daily,0.8631723710050719,0.8795054386843519,0.007921987936608536,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML2,default,FINAL,RMSE_test_annual_rate,0.5429897875952602,0.6403219274906984,0.07803967770437024,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0
+ML2,default,FINAL,bias_test_annual_rate,-0.2240542267232755,-0.3508906855460587,0.07958897651425653,${gia_root}/model_v8_dev/m2/seb/ml_student_stop15n/rows,84.0,10.0

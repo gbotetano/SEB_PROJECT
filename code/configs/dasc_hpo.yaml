@@ -1,0 +1,356 @@
+experiment: dasc_hpo
+description: 'P6 random search, fixed BEFORE running (seed 20261210): 24 configurations
+  per network from the grid; selection by the mean (over the 7 selected members) of
+  the standardized teacher VAL loss (val days of the teacher, monitored, NOT used
+  for early stopping: stopping uses the corrected stop set train15n); 1 seed per trial
+  (20261210); winner: 5 seeds (20261210-14) on the 84 members; max 300 epochs, patience
+  8 (ML1) / 20 (ML2), batch as before'
+members:
+  ZON: 793
+  AG: 113
+  SG: 129
+  YAN: 35
+  QQG: 123
+  QIC: 561
+  ANT: 795
+grid:
+  hidden:
+  - 16
+  - 32
+  - 64
+  layers:
+  - 1
+  - 2
+  lr:
+  - 0.0003
+  - 0.001
+  - 0.003
+  dropout:
+  - 0.0
+  - 0.2
+  weight_decay:
+  - 0.0
+  - 0.0001
+seq_ML1:
+- 90
+- 180
+- 365
+trials:
+  ML1:
+  - trial: 1
+    hidden: 16
+    layers: 1
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0
+    seq: 90
+  - trial: 2
+    hidden: 16
+    layers: 1
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+    seq: 90
+  - trial: 3
+    hidden: 64
+    layers: 2
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0
+    seq: 365
+  - trial: 4
+    hidden: 64
+    layers: 1
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 365
+  - trial: 5
+    hidden: 64
+    layers: 1
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+    seq: 365
+  - trial: 6
+    hidden: 16
+    layers: 1
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 365
+  - trial: 7
+    hidden: 16
+    layers: 1
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0
+    seq: 365
+  - trial: 8
+    hidden: 16
+    layers: 2
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+    seq: 365
+  - trial: 9
+    hidden: 32
+    layers: 1
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 180
+  - trial: 10
+    hidden: 16
+    layers: 1
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0
+    seq: 90
+  - trial: 11
+    hidden: 16
+    layers: 1
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0
+    seq: 180
+  - trial: 12
+    hidden: 64
+    layers: 1
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0
+    seq: 180
+  - trial: 13
+    hidden: 16
+    layers: 1
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 180
+  - trial: 14
+    hidden: 64
+    layers: 2
+    lr: 0.001
+    dropout: 0.0
+    weight_decay: 0.0001
+    seq: 90
+  - trial: 15
+    hidden: 64
+    layers: 1
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+    seq: 90
+  - trial: 16
+    hidden: 64
+    layers: 2
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0
+    seq: 365
+  - trial: 17
+    hidden: 16
+    layers: 2
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0
+    seq: 90
+  - trial: 18
+    hidden: 16
+    layers: 2
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+    seq: 90
+  - trial: 19
+    hidden: 32
+    layers: 2
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 90
+  - trial: 20
+    hidden: 64
+    layers: 2
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 180
+  - trial: 21
+    hidden: 32
+    layers: 2
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0
+    seq: 180
+  - trial: 22
+    hidden: 64
+    layers: 2
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 365
+  - trial: 23
+    hidden: 16
+    layers: 1
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0001
+    seq: 90
+  - trial: 24
+    hidden: 16
+    layers: 1
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+    seq: 365
+  ML2:
+  - trial: 1
+    hidden: 32
+    layers: 2
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0001
+  - trial: 2
+    hidden: 16
+    layers: 2
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+  - trial: 3
+    hidden: 64
+    layers: 2
+    lr: 0.001
+    dropout: 0.0
+    weight_decay: 0.0001
+  - trial: 4
+    hidden: 32
+    layers: 2
+    lr: 0.001
+    dropout: 0.0
+    weight_decay: 0.0
+  - trial: 5
+    hidden: 64
+    layers: 1
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0
+  - trial: 6
+    hidden: 16
+    layers: 2
+    lr: 0.001
+    dropout: 0.0
+    weight_decay: 0.0001
+  - trial: 7
+    hidden: 16
+    layers: 2
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0001
+  - trial: 8
+    hidden: 32
+    layers: 1
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0
+  - trial: 9
+    hidden: 64
+    layers: 2
+    lr: 0.003
+    dropout: 0.0
+    weight_decay: 0.0
+  - trial: 10
+    hidden: 32
+    layers: 2
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0001
+  - trial: 11
+    hidden: 64
+    layers: 2
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0001
+  - trial: 12
+    hidden: 16
+    layers: 2
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0
+  - trial: 13
+    hidden: 16
+    layers: 2
+    lr: 0.003
+    dropout: 0.0
+    weight_decay: 0.0001
+  - trial: 14
+    hidden: 32
+    layers: 2
+    lr: 0.003
+    dropout: 0.0
+    weight_decay: 0.0
+  - trial: 15
+    hidden: 32
+    layers: 2
+    lr: 0.0003
+    dropout: 0.2
+    weight_decay: 0.0
+  - trial: 16
+    hidden: 32
+    layers: 2
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0001
+  - trial: 17
+    hidden: 16
+    layers: 1
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0001
+  - trial: 18
+    hidden: 32
+    layers: 2
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0
+  - trial: 19
+    hidden: 64
+    layers: 1
+    lr: 0.003
+    dropout: 0.0
+    weight_decay: 0.0
+  - trial: 20
+    hidden: 32
+    layers: 1
+    lr: 0.0003
+    dropout: 0.0
+    weight_decay: 0.0
+  - trial: 21
+    hidden: 32
+    layers: 1
+    lr: 0.003
+    dropout: 0.2
+    weight_decay: 0.0001
+  - trial: 22
+    hidden: 32
+    layers: 1
+    lr: 0.001
+    dropout: 0.0
+    weight_decay: 0.0
+  - trial: 23
+    hidden: 64
+    layers: 2
+    lr: 0.001
+    dropout: 0.2
+    weight_decay: 0.0001
+  - trial: 24
+    hidden: 32
+    layers: 1
+    lr: 0.003
+    dropout: 0.0
+    weight_decay: 0.0001
+selection_score: mean over the 7 selected members of RMSE_val_daily(trial) / RMSE_val_daily(default
+  configuration, P0b, seed 20261210) for that member (scale-free; lower is better);
+  ties -> fewer parameters. Fixed before running.
+run: 'GPU, one process, trials sequential (ML_DEVICE=cuda); winner: 5 seeds x 84 members'

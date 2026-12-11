@@ -1,0 +1,151 @@
+experiment: ml_student
+description: Pure-ML student (black box with known truth), Gianella 10-dic; design
+  and prediction in REPORTE_SEB.md
+script: src/ml_student.py
+out_dir: ${gia_root}/model_v8_dev/m2/seb/ml_student
+teacher: 84 accepted COSIPY members (cosipy_hru_T2_members_v21.csv)
+models:
+  ML1: LSTM 1 layer 32 units, 365-day sequence, batch 128, max 60 epochs, patience
+    8
+  ML2: dense 8-32-32-1 ReLU, Bolibar-type features, batch 256, max 300 epochs, patience
+    20
+variants:
+  main: T and P only
+  doy: + sin/cos day of year (declared variant)
+seeds_all_members:
+- 20261210
+- 20261211
+- 20261212
+- 20261213
+- 20261214
+- 20261215
+- 20261216
+- 20261217
+- 20261218
+- 20261219
+seeds_note: seeds 20261210-12 ran first (jobs 1585442/43, rows <CODE>_m<M>_<MODEL>_<VAR>.csv);
+  20261213-19 added after Gianella's seed rule (rows ..._s3-9.csv)
+convergence_curve:
+  members:
+    ZON: 793
+    AG: 113
+    SG: 129
+    YAN: 35
+    QQG: 123
+    QIC: 561
+    ANT: 795
+  member_note: 'COSIPY ''best member by val'' per glacier (ec_annual_members_cosipy_v21.csv
+    role); ANT: v21 best member 795'
+  seeds:
+  - 20261210
+  - 20261211
+  - 20261212
+  - 20261213
+  - 20261214
+  - 20261215
+  - 20261216
+  - 20261217
+  - 20261218
+  - 20261219
+  - 20261220
+  - 20261221
+  - 20261222
+  - 20261223
+  - 20261224
+  - 20261225
+  - 20261226
+  - 20261227
+  - 20261228
+  - 20261229
+  - 20261230
+  - 20261231
+  - 20261232
+  - 20261233
+  - 20261234
+  - 20261235
+  - 20261236
+  - 20261237
+  - 20261238
+  - 20261239
+  - 20261240
+  - 20261241
+  - 20261242
+  - 20261243
+  - 20261244
+  - 20261245
+  - 20261246
+  - 20261247
+  - 20261248
+  - 20261249
+  - 20261250
+  - 20261251
+  - 20261252
+  - 20261253
+  - 20261254
+  - 20261255
+  - 20261256
+  - 20261257
+  - 20261258
+  - 20261259
+  - 20261260
+  - 20261261
+  - 20261262
+  - 20261263
+  - 20261264
+  - 20261265
+  - 20261266
+  - 20261267
+  - 20261268
+  - 20261269
+  - 20261270
+  - 20261271
+  - 20261272
+  - 20261273
+  - 20261274
+  - 20261275
+  - 20261276
+  - 20261277
+  - 20261278
+  - 20261279
+  - 20261280
+  - 20261281
+  - 20261282
+  - 20261283
+  - 20261284
+  - 20261285
+  - 20261286
+  - 20261287
+  - 20261288
+  - 20261289
+  - 20261290
+  - 20261291
+  - 20261292
+  - 20261293
+  - 20261294
+  - 20261295
+  - 20261296
+  - 20261297
+  - 20261298
+  - 20261299
+  - 20261300
+  - 20261301
+  - 20261302
+  - 20261303
+  - 20261304
+  - 20261305
+  - 20261306
+  - 20261307
+  - 20261308
+  - 20261309
+  N:
+  - 5
+  - 10
+  - 20
+  - 50
+  - 100
+  models:
+  - ML1
+  - ML2
+  variant: main
+  note: seeds 0-9 reused from the all-member run (deterministic); 10-99 run in chunks
+    of 10 (rows ..._c<k>.csv)

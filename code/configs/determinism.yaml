@@ -1,0 +1,10 @@
+# torch settings of every training script (p2config.set_determinism). Always: use_deterministic_algorithms(True), cudnn.deterministic = True,
+# cudnn.benchmark = False, CUBLAS_WORKSPACE_CONFIG=:4096:8. Intra-op CPU threads: 1, except where the delivered runs used 4 (OMP_NUM_THREADS=4
+# in their GPU jobs). R3 (10-dic): ForcingNet with 4 threads reproduces the delivered CSVs exactly (max |diff| 0); with 1 thread it is also
+# deterministic but differs in the last float32 bit (<= 2.4e-7) because the CPU reductions are summed in another order.
+torch_threads:
+  default: 1
+  forcingnet_v8: 4
+  forcingnet_v8b: 4
+  forcingnet_v8c: 4
+  ml_multi: 4

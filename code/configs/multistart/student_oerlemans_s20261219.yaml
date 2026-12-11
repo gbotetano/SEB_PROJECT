@@ -1,0 +1,87 @@
+experiment: student_oerlemans
+description: first physically structured student (Oerlemans-type, T and P only + potential
+  radiation); same teachers, calibration and +2 K as prueba 0; val years out of sample
+out_dir: ${gia_root}/model_v8_dev/m2/seb/multistart/s20261219/student
+seed: 20261219
+codes:
+- ZON
+- AG
+- SG
+- YAN
+- QQG
+- QIC
+- ANT
+phase:
+  T50_T2: 2.42
+  T50_T2_scale: 0.91
+  source: phase_T50_fit_v8.csv row ALL / T2 (inputs_albedo_20261202)
+variants:
+  main:
+    nset: 2000
+    free:
+      pf:
+      - 0.3
+      - 3.0
+      c0:
+      - -200.0
+      - 50.0
+      c1:
+      - 0.0
+      - 40.0
+      tau:
+      - 0.3
+      - 0.9
+    fixed:
+      a_fresh: 0.79
+      d_star: 0.0064
+      a_firn: 0.694
+      t_star: 8.72
+    a_ice_if_no_obs:
+    - 0.1
+    - 0.5
+    sources:
+      a_ice: alpha_ice_obs_v8.csv per glacier (ZON 0.263, AG 0.27, SG 0.214, QQG 0.341,
+        ANT 0.352); YAN and QIC free [0.10, 0.50]
+      a_fresh: 0.79, value given by Gianella (10-dic) (member 577 has 0.784)
+      d_star: 6.4 mm w.e., value given by Gianella (10-dic); source not verified by
+        me
+      a_firn: 0.694, member 577 (config_577.json)
+      t_star: 8.72 d, member 577 (config_577.json)
+      bounds: 'wide physical bounds, own choice: pf 0.3-3, c0 -200..50 W m-2, c1 0-40
+        W m-2 K-1, tau 0.3-0.9'
+  albedo_free:
+    nset: 4000
+    free:
+      pf:
+      - 0.3
+      - 3.0
+      c0:
+      - -200.0
+      - 50.0
+      c1:
+      - 0.0
+      - 40.0
+      tau:
+      - 0.3
+      - 0.9
+      a_ice:
+      - 0.1
+      - 0.55
+      a_fresh:
+      - 0.7
+      - 0.95
+      a_firn:
+      - 0.45
+      - 0.75
+      t_star:
+      - 1.0
+      - 30.0
+      d_star:
+      - 0.001
+      - 0.03
+    fixed: {}
+    a_ice_if_no_obs:
+    - 0.1
+    - 0.55
+    sources:
+      use: sensitivity only

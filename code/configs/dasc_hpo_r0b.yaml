@@ -1,0 +1,21 @@
+# DASC R0b (Gianella, 10-dic 17:35), written BEFORE running the re-evaluation. VAL ONLY (ML_FULL unset: input cut at the last val day).
+purpose: re-evaluate the 3 best P6 configurations of each network and the default with 5 seeds before declaring any winner
+seeds: [20261210, 20261211, 20261212, 20261213, 20261214]
+members: {ZON: 793, AG: 113, SG: 129, YAN: 35, QQG: 123, QIC: 561, ANT: 795}
+stop: train15n, max 300 epochs, patience 8 (as P0b / P6)
+candidates:
+  ML1:
+    default: {hidden: 32, layers: 1, lr: 0.001, dropout: 0.0, weight_decay: 0.0, seq: 365}
+    t04: {hidden: 64, layers: 1, lr: 0.003, dropout: 0.2, weight_decay: 0.0001, seq: 365}
+    t12: {hidden: 64, layers: 1, lr: 0.0003, dropout: 0.0, weight_decay: 0.0, seq: 180}
+    t09: {hidden: 32, layers: 1, lr: 0.0003, dropout: 0.2, weight_decay: 0.0001, seq: 180}
+  ML2:
+    default: {hidden: 32, layers: 2, lr: 0.001, dropout: 0.0, weight_decay: 0.0}
+    t06: {hidden: 16, layers: 2, lr: 0.001, dropout: 0.0, weight_decay: 0.0001}
+    t13: {hidden: 16, layers: 2, lr: 0.003, dropout: 0.0, weight_decay: 0.0001}
+    t08: {hidden: 32, layers: 1, lr: 0.003, dropout: 0.2, weight_decay: 0.0}
+top3_source: dasc_hpo/hpo_trials.csv (1 seed; sorted by score, ties -> fewer parameters)
+score_per_seed: "mean over the 7 members of RMSE_val_daily(config, seed) / RMSE_val_daily(default, seed 20261210, input cut at the last val day) - the same reference as P6"
+report: mean and sd (ddof 1) over the 5 seeds of the per-seed score, per configuration
+rule: "a candidate replaces the default only if mean_default - mean_candidate > max(sd_candidate, sd_default) (more than 1 between-seed sd; the larger sd, conservative). If several pass, the lowest mean. Otherwise: tie, the default stays."
+test: "only for the final configuration, after choosing it (if the default stays, its test numbers are the P0b/P3 ones already reported)"

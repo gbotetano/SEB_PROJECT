@@ -1,0 +1,19 @@
+student,a_relerr_lt_10pct_n_glaciers,a_10pct,a_relerr_lt_20pct_n_glaciers,a_20pct,a_relerr_lt_30pct_n_glaciers,a_30pct,b_spearman_ge_0.5_n_glaciers,b_0.5,b_spearman_ge_0.6_n_glaciers,b_0.6,b_spearman_ge_0.7_n_glaciers,b_0.7
+L2_phaseT,1,FAIL,2,FAIL,4,FAIL,0,FAIL,0,FAIL,0,FAIL
+L2_phaseT_c1phys,0,FAIL,3,FAIL,4,FAIL,1,FAIL,1,FAIL,0,FAIL
+LUPI L1,2,FAIL,3,FAIL,5,PASS,1,FAIL,1,FAIL,0,FAIL
+LUPI L2,2,FAIL,3,FAIL,4,FAIL,0,FAIL,0,FAIL,0,FAIL
+LUPI L2_annual,0,FAIL,2,FAIL,5,PASS,0,FAIL,0,FAIL,0,FAIL
+Oerlemans annual (main),1,FAIL,3,FAIL,5,PASS,2,FAIL,1,FAIL,0,FAIL
+Oerlemans annual albedo_free,0,FAIL,2,FAIL,5,PASS,0,FAIL,0,FAIL,0,FAIL
+annual_main_phaseT,1,FAIL,4,FAIL,6,PASS,0,FAIL,0,FAIL,0,FAIL
+annual_main_phaseT_c1phys,0,FAIL,2,FAIL,3,FAIL,1,FAIL,0,FAIL,0,FAIL
+DD,0,FAIL,0,FAIL,1,FAIL,0,FAIL,0,FAIL,0,FAIL
+PDD,0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL
+ML1 doy (stop on val),0,FAIL,0,FAIL,0,FAIL,1,FAIL,0,FAIL,0,FAIL
+ML1 (stop on val),0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL
+ML2 doy (stop on val),0,FAIL,0,FAIL,0,FAIL,1,FAIL,0,FAIL,0,FAIL
+ML2 (stop on val),0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL
+ML1 multi-glacier (LOGO),0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL,0,FAIL
+ML1 (stop on train 15 %),0,FAIL,0,FAIL,0,FAIL,1,FAIL,1,FAIL,0,FAIL
+ML2 (stop on train 15 %),0,FAIL,0,FAIL,0,FAIL,1,FAIL,0,FAIL,0,FAIL

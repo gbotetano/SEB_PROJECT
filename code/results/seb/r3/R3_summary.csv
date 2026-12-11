@@ -1,0 +1,10 @@
+model,files,numeric_columns,max_abs_diff,nan_mismatch,text_mismatch,problems,timing_columns_excluded
+DD (ti_teacher),1,24,0.0,0,0,0,
+ForcingNet,252,2168,0.0,0,0,0,seconds
+"ForcingNet, 1 CPU thread (not the delivered setting)",252,2168,2.384185791015625e-07,0,0,0,seconds
+LUPI L2,10,240,0.0,0,0,0,
+ML1,21,245,0.0,0,0,0,"dropout, hidden, layers, lr, sec, seq, weight_decay"
+ML1 multi-glacier (seed 20261210),7,56,0.0,0,0,0,sec
+ML2,21,245,0.0,0,0,0,"dropout, hidden, layers, lr, sec, seq, weight_decay"
+Oerlemans main,10,190,0.0,0,0,0,
+"P6 trial on GPU (ML1 t04, ZON 793)",1,26,0.0,0,0,0,sec

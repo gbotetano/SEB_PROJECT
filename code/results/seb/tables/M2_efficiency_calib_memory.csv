@@ -1,0 +1,9 @@
+item,jobs,elapsed_s,alloc_cpus,gpu,n_runs,alloc_core_s_per_run,gpu_s_per_run,maxrss_job_GB,parallel_processes,maxrss_per_process_GB,source_rows
+"DD + PDD (+ DD free) grid search, per COSIPY member",1585287,78,4,False,84.0,3.7142857142857144,,0.268304,4,0.067076,p0/ti_teacher_dSMB.csv (COSIPY rows)
+"Oerlemans main + albedo_free, 1 start (LHS 2000 / 4000 sets), per member x teacher x variant",1585383,202,4,False,212.0,3.811320754716981,,0.375428,4,0.093857,student/student_oerlemans_dSMB.csv
+"LUPI L1 / L2 / L2_annual, 1 start, per member x fit",1585389,311,4,False,252.0,4.936507936507937,,1.592176,4,0.398044,lupi/lupi_members.csv
+"ML1 + ML2, P0b (stop15n, max 300 epochs), per member x seed x network (4 nodes)","1585508,1585509,1585510,1585511",452,256,False,1680.0,65.02857142857142,,33.099756,64,0.5171836875,ml_student_stop15n/rows
+ML1 multi-glacier LOGO (GPU),1585491,1175,8,True,,,,1.783632,1,1.783632,ml_multi_e200
+"ForcingNet with history, 6 glaciers x 5 seeds (GPU)",1585512,237,8,True,30.0,,7.9,1.966228,1,1.966228,forcingnet_hist
+"TropSEB HRU, gate (i) run A, 600 members x 7 glaciers control + points (GPU)",1583959,15994,8,True,,,,2.806468,1,2.806468,tropseb/out/gate_A
+"TropSEB HRU P fisica +2, AG ANT 20+32 cases (CPU 20)",1585497,1953,20,False,52.0,751.1538461538462,,29.50258,20,1.475129,seb/pfisica_T2

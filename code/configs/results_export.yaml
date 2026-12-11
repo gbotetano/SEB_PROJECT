@@ -1,0 +1,89 @@
+# What goes from the outputs directory (${out}, configs/paths.yaml) into the repository folder results/seb/ (public, GitHub).
+# Rules (Gianella 10-dic): CSV results by seed / start; NO input data. Excluded:
+#  - YAN (Yanamarey/Yanaucsha data are used with permission): its daily series and its per-cell file (aggregate metrics are kept);
+#  - files with daily OBSERVED values (AWS albedo of snow events, AWS precipitation ledgers), EXCEPT the two inputs of the report figures in
+#    group figdata (R5: figures reproducible from results/seb except the YAN panels);
+#  - the outputs of the cancelled one-seed P6 winner (they contain test metrics of a non-final configuration; R0b);
+#  - binaries (npz, nc, pt).
+dest: results/seb
+groups:
+  inputs_meta:                               # metadata only (dates of the splits, forcing windows): no observation values
+    - {src: data/forzante_v8, glob: "splits_v8.csv", root: cosipy_v8}
+    - {src: results, glob: "v8_forcing_windows.csv", root: cosipy_v8}
+  tables:                                    # report tables
+    - {src: dasc, glob: "*.csv"}
+    - {src: dasc, glob: "MANIFEST_DASC.md"}
+    - {src: scorecard, glob: "*.csv"}
+    - {src: harmonized, glob: "*.csv"}
+    - {src: lupi_vs_annual, glob: "*.csv"}
+    - {src: audit, glob: "*.csv"}
+    - {src: multistart, glob: "*.csv"}
+    - {src: p0, glob: "*.csv"}
+  per_seed/structured/s20261210/student:     # start 1 of the structured students (same tree as starts 2-10)
+    - {src: student, glob: "*.csv"}
+  per_seed/structured/s20261210/lupi:
+    - {src: lupi, glob: "*.csv"}
+  per_seed/structured/s20261210/lupi_phase:
+    - {src: lupi_phase, glob: "*.csv"}
+  per_seed/structured:                       # starts 2-10 (folder per start kept: multistart/s<seed>/...)
+    - {src: multistart, glob: "s2026121*/*/*.csv", keep_tree: true}
+  per_seed/ml_p0b/rows:                      # ML1 / ML2 default configuration, 10 seeds x 84 members (final configuration)
+    - {src: ml_student_stop15n/rows, glob: "*.csv"}
+  per_seed/ml_p0b/hist:
+    - {src: ml_student_stop15n/hist, glob: "*.csv"}
+  per_seed/ml_p0_e300:
+    - {src: ml_student_stop15_e300/rows, glob: "*.csv"}
+  per_seed/ml_multi:
+    - {src: ml_multi_e200, glob: "*.csv"}
+  per_seed/forcingnet_report:                # ForcingNet under warming (report run, forcingnet_v8.py)
+    - {src: forcingnet, glob: "*.csv"}
+    - {src: forcingnet, glob: "*.json"}
+  per_seed/forcingnet_curves:                # with per-epoch history (forcingnet_v8b.py), seeds 20261210-14 and 20261215-19
+    - {src: forcingnet_hist, glob: "*.csv"}
+    - {src: forcingnet_hist, glob: "*.json"}
+    - {src: forcingnet_hist_s15, glob: "*.csv", prefix: "s15_"}
+    - {src: forcingnet_hist_s15, glob: "*.json"}
+  hpo/p6:                                    # P6 search: 24 configurations x 2 networks, 1 seed, val only
+    - {src: dasc_hpo, glob: "hpo_trials.csv"}
+    - {src: dasc_hpo, glob: "P6_*.csv"}
+    - {src: dasc_hpo, glob: "ML*_t*/rows/*.csv", keep_tree: true}
+    - {src: dasc_hpo, glob: "provenance_default_nofull/rows/*.csv", keep_tree: true}
+  hpo/r0b:                                   # R0b re-evaluation (3 best + default, 10 seeds, val only), decision, R0 timeline
+    - {src: dasc_hpo_r0b, glob: "*.csv"}
+    - {src: dasc_hpo_r0b, glob: "*.yaml"}
+    - {src: dasc_hpo_r0b, glob: "ML*/rows/*.csv", keep_tree: true}
+  figdata:                                   # inputs of the report figures (src/figs/) not already above; R5 (Gianella 10-dic): the figures must
+                                             # be reproducible from results/seb except the YAN panels.
+    - {src: albedo_phase, glob: "albedo_phase_days.csv"}
+    - {src: albedo_phase, glob: "albedo_by_phase.csv"}
+    - {src: eval, glob: "eval_gate_ii_rules.csv"}
+    - {src: eval, glob: "eval_pfisica_rules.csv"}
+    - {src: pfisica_T2, glob: "pfisica_T2_dSMB.csv"}
+    - {src: e5, glob: "e5_oos_summary.csv"}
+    - {src: snowdiag_v2, glob: "events_v2_daily_common.csv"}
+    - {src: figs_r5, glob: "scorecard_harmonized_p0b.csv"}      # written by fig_h.py
+    - {src: figs_r5, glob: "ml_p0b_members_harmonized.csv"}     # written by fig_h.py
+  r3:
+    - {src: r3, glob: "R3_*.csv"}
+    - {src: r3, glob: "*/run_devices/*.csv", keep_tree: true}
+  snowdiag:
+    - {src: snowdiag_v2, glob: "summary_v2_*.csv"}
+    - {src: snowdiag_v2, glob: "mass_ledger_v2_summary.csv"}
+    - {src: snowdiag_v2, glob: "compare_v1_v2.csv"}
+    - {src: snowdiag_v2, glob: "*.md"}
+exclude:                                     # fnmatch on the file name
+  - "*YAN*series*"
+  - "series_struct_YAN*"
+  - "P2_series_YAN*"
+  - "M1_cells_YAN*"
+  - "M1_outline_mask_YAN*"
+  - "winner_*"
+  - "events_v2_obs*"
+  - "events_v2_cosipy_hourly*"
+  - "events.csv"
+  - "events_model*"
+  - "mass_ledger_v2_daily_*"
+  - "*.npz"
+  - "*.nc"
+  - "*.pt"
+  - "tasks*.txt"

@@ -1,0 +1,4 @@
+# R3 reproducibility check (Gianella 10-dic): 1 member per glacier (the selected COSIPY member of each glacier, as in the report), all seeds.
+members: {ZON: 793, AG: 113, SG: 129, YAN: 35, QQG: 123, QIC: 561, ANT: 795}
+forcingnet_codes: [ZON, AG, SG, QQG, ANT, QIC]     # glaciers with an AWS (as the delivered ForcingNet runs)
+tolerance: "0 or the rounding of the delivered CSV (float written with pandas default repr: exact; if a value is written rounded, its last digit)"

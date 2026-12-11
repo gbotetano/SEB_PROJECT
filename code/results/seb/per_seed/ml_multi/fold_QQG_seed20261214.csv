@@ -1,0 +1,2 @@
+heldout,member,seed,epochs_run,best_epoch,val_loss_train_glaciers,dSMB_ml,dSMB_teacher,ratio,r_val_daily_heldout,RMSE_val_daily_heldout,sec
+QQG,123,20261214,18,13,0.2782669569992874,-1.5793384188843378,-4.56334,0.3460926468078946,0.8067273999237129,0.004337088084591425,10.515291452407837
